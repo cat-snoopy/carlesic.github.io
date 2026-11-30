@@ -10,7 +10,7 @@ This is the list of projects found in my repository
 |:-------------|:------------------|
 | [CS162](./CS162/)      | AnimalGame.py     | 
 | [CS271](./CS271/)     | String_Primitives_and_Macros.asm   |
-| CS261        | hash_map_oa.py, hash_map_oa.py   | 
-| CS290        | MERN app.zip | 
+| [CS261](./CS261/)        | hash_map_oa.py, hash_map_oa.py   | 
+| [CS290](./CS290/)       | MERN app.zip | 
 
 
