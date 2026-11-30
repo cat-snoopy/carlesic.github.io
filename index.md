@@ -4,7 +4,7 @@ layout: default
 
 # Projects
 
-This is the list of projects found in my repository
+List of projects found in my repository
 
 | Class      | Project          | 
 |:-------------|:------------------|
