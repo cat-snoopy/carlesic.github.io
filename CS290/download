@@ -1,3 +1,0 @@
-MONGODB_CONNECT_STRING='mongodb+srv://user:<db_password>@exercises.2lda3ls.mongodb.net/'
-PORT=3000
-
