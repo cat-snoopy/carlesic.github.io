@@ -1,4 +1,5 @@
 # Catherine Carlesimo Portfolio
+This repository contains the portfolio projects that I have completed thus far. 
 
 ## Projects
 
